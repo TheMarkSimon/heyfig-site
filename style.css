@@ -1,0 +1,9 @@
+:root { --ink: #2B2729; --soft: #6E676B; --bg: #FFFFFF; --line: #ECE8EB; --link: #D42A6E; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 Assistant, Arial, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 16px 56px; }
+h1 { font-size: 28px; line-height: 1.3; margin: 0 0 12px; }
+h2 { font-size: 20px; line-height: 1.4; margin: 36px 0 10px; }
+p, li { margin: 0 0 12px; }
+ul { padding-inline-start: 22px; margin: 0 0 12px; }
+a { color: var(--link); }
+footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; }
